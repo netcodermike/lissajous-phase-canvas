@@ -12,7 +12,7 @@ Run the following command in this repository and open [localhost:8000](http://lo
 
     python -m http.server 8000
 
-The horizontal coordinate is the sine of its frequency times the tracing angle plus phase. The vertical coordinate uses its own frequency. The curve completes one full cycle and can be downloaded as a PNG.
+The horizontal coordinate is the sine of its frequency times the tracing angle plus phase. The vertical coordinate uses its own frequency. The trace covers the common repeat interval, 2π divided by the greatest common divisor of the two multipliers. Scrub **Trace progress** to follow the gold point and save the current view as PNG.
 
 ## Verify
 
